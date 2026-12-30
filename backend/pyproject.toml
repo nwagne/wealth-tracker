@@ -5,7 +5,14 @@ build-backend = "hatchling.build"
 [project]
 name = "wealth-tracker"
 version = "0.1.0"
-dependencies = ["fastapi", "uvicorn"]
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "sqlalchemy>=2",
+    "alembic",
+    "psycopg[binary]",
+    "pydantic-settings",
+]
 
 [project.optional-dependencies]
 dev = ["pytest", "httpx2"]
