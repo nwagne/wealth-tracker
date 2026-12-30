@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "wealth-tracker"
+version = "0.1.0"
+dependencies = ["fastapi", "uvicorn"]
+
+[project.optional-dependencies]
+dev = ["pytest", "httpx2"]
+dbt = ["dbt-core>=1.12,<2", "dbt-postgres"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/wealth_tracker"]

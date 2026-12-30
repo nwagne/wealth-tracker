@@ -1,17 +1,30 @@
 # Python
 __pycache__/
 *.pyc
-.env
+.venv/
 venv/
+*.egg-info/
+.pytest_cache/
+
+# Umgebungsvariablen
+.env
 .env.*
+!.env.example
 
 # Node
 node_modules/
 dist/
 build/
 
-# VS Code
-.vscode/
+# dbt
+target/
+dbt_packages/
+logs/
+profiles.yml
+
+# VS Code (nur die MCP-Konfiguration teilen)
+.vscode/*
+!.vscode/mcp.json
 
 # Docker
 *.log

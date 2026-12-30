@@ -10,6 +10,7 @@ Eine selbstgehostete Webapplikation zum Tracking des persönlichen Vermögens.
 ## Technologien (geplant)
 - **Frontend:** React + TailwindCSS
 - **Backend:** FastAPI + PostgreSQL (Supabase)
+- **Analytics:** data build tools
 - **CI/CD:** GitHub Actions
 - **Docs:** Confluence + Markdown (docs/)
 - **Agenten:** Claude / GPT über MCP
