@@ -11,6 +11,8 @@ export default function Entry() {
   const [history, setHistory] = useState([])
   const [editing, setEditing] = useState(null)
   const [error, setError] = useState('')
+  const [filter, setFilter] = useState('')
+  const [target, setTarget] = useState('')
 
   async function load() {
     const [o, e, h] = await Promise.all([api('/options'), api('/entries'), api('/net-worth')])
@@ -41,6 +43,15 @@ export default function Entry() {
   const subName = (id) =>
     options.categories.flatMap((c) => c.subcategories).find((s) => s.id === id)?.name
   const latest = history.at(-1)
+  const months = [...new Set(entries.map((e) => e.month_end))]
+  const shown = months.includes(filter) ? filter : months[0]
+
+  const copy = () => run(async () => {
+    await api(`/entries/copy?source=${shown}&target=${target}-01`, 'POST')
+    const [y, m] = target.split('-').map(Number)
+    setFilter(`${target}-${new Date(y, m, 0).getDate()}`)
+    setTarget('')
+  })
 
   return (
     <main className="mx-auto max-w-5xl space-y-8 p-4">
@@ -69,13 +80,25 @@ export default function Entry() {
           onSave={save} onCancel={() => setEditing(null)} />
       )}
 
+      <div className="flex flex-wrap items-end gap-3">
+        <label>Angezeigter Monat
+          <select value={shown ?? ''} onChange={(e) => setFilter(e.target.value)}>
+            {months.map((m) => <option key={m}>{m}</option>)}
+          </select>
+        </label>
+        <label>Kopieren nach<input type="month" value={target} onChange={(e) => setTarget(e.target.value)} /></label>
+        <button disabled={!target} onClick={copy} className="rounded bg-slate-900 px-4 py-2 text-white disabled:opacity-40">
+          Monat kopieren
+        </button>
+      </div>
+
       <div className="overflow-x-auto">
         <table className="w-full text-sm">
           <thead>
             <tr><th>Monat</th><th>Sub-Kategorie</th><th>Broker/Bank</th><th>Instrument</th><th>Marktwert</th><th></th></tr>
           </thead>
           <tbody>
-            {options && entries.map((e) => (
+            {options && entries.filter((e) => e.month_end === shown).map((e) => (
               <tr key={e.id}>
                 <td>{e.month_end}</td><td>{subName(e.subcategory_id)}</td>
                 <td>{e.institution}</td><td>{e.instrument}</td><td>{chf(e.market_value_chf)}</td>

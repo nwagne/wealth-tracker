@@ -13,7 +13,7 @@ CSV = Path(__file__).resolve().parents[3] / "data" / "fonds_breakdown.csv"
 REGIONS = {"United States": "Nordamerika", "Canada": "Nordamerika", "Japan": "Pazifik",
            "United Kingdom": "Europa", "Switzerland": "Europa", "France": "Europa",
            "Germany": "Europa", "Taiwan": "Emerging Markets", "China": "Emerging Markets",
-           "South Korea": "Emerging Markets", "India": "Emerging Markets",
+           "South Korea": "Pazifik", "Luxembourg": "Europa", "India": "Emerging Markets",
            "Brazil": "Emerging Markets", "Crypto": "Crypto"}
 
 

@@ -1,4 +1,6 @@
+from calendar import monthrange
 from collections.abc import Iterator
+from datetime import date
 from decimal import Decimal
 
 from fastapi import Depends, FastAPI, HTTPException
@@ -114,3 +116,18 @@ def net_worth(session: Session = Depends(get_session)) -> list[dict]:
 from wealth_tracker.api.analytics import router  # noqa: E402
 
 app.include_router(router)
+
+
+@app.post("/entries/copy", status_code=201)
+def copy_month(source: date, target: date, session: Session = Depends(get_session)) -> dict:
+    target = target.replace(day=monthrange(target.year, target.month)[1])
+    if session.scalar(select(Entry.id).where(Entry.month_end == target).limit(1)):
+        raise HTTPException(409, "Im Zielmonat gibt es bereits Einträge")
+    rows = session.scalars(select(Entry).where(Entry.month_end == source)).all()
+    if not rows:
+        raise HTTPException(404, "Im Quellmonat gibt es keine Einträge")
+    for old in rows:
+        values = {c.name: getattr(old, c.name) for c in Entry.__table__.columns if c.name != "id"}
+        session.add(Entry(**{**values, "month_end": target, "deposit_chf": 0}))
+    session.commit()
+    return {"copied": len(rows)}
