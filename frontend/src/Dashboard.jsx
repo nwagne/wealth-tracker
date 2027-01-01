@@ -49,6 +49,55 @@ function Donut({ title, data }) {
   )
 }
 
+// Monatsende als YYYY-MM-DD (month: 1-12, 0 = Dezember des Vorjahres)
+const monthEnd = (year, month) => new Date(Date.UTC(year, month, 0)).toISOString().slice(0, 10)
+
+const PERIODS = [
+  ['Letzter Monat', (y, m) => monthEnd(y, m - 1)],
+  ['Year to date', (y) => monthEnd(y, 0)],
+  ['Letzte 12 Monate', (y, m) => monthEnd(y - 1, m)],
+]
+
+// Reinvermögen ohne Pensionskasse
+const withoutPension = (h) => h.total - sum(h.balance.filter((b) => b.name.startsWith('Pensionskasse')))
+
+function change(history, end, base) {
+  const [y, m] = end.split('-').map(Number)
+  const now = history.find((h) => h.month === end)
+  const before = history.find((h) => h.month === base(y, m))
+  if (!now || !before) return null
+  const total = withoutPension(now) - withoutPension(before)
+  const gain = now.inv_gain - before.inv_gain
+  return { total, gain, saved: total - gain }
+}
+
+function Savings({ history, month }) {
+  const [y, m] = month.split('-').map(Number)
+  const previous = monthEnd(y, m - 1)
+  const show = (v) => (v == null ? '–' : chf(v))
+  return (
+    <div className="overflow-x-auto">
+      <table className="w-full text-sm">
+        <caption className="text-left font-semibold">Veränderung per {month} (ohne Pensionskasse)</caption>
+        <thead><tr><th></th>{PERIODS.map(([label]) => <th key={label}>{label}</th>)}</tr></thead>
+        <tbody>
+          {[['total', 'Vermögenszu-/abnahme'], ['gain', 'Rendite aus Anlagen'], ['saved', 'Sparrate']].map(([key, label]) => (
+            <tr key={key}>
+              <th>{label}</th>
+              {PERIODS.map(([name, base]) => (
+                <td key={name}>
+                  {show(change(history, month, base)?.[key])}
+                  <div className="text-xs text-slate-500">Stand Vormonat: {show(change(history, previous, base)?.[key])}</div>
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  )
+}
+
 export function Wealth({ data, month }) {
   const groups = (names) => names.map((g) => {
     const rows = month.balance.filter((b) => b.group === g)
@@ -67,6 +116,7 @@ export function Wealth({ data, month }) {
           <tbody><tr><th>Reinvermögen</th><th>{chf(month.total)}</th></tr></tbody>
         </table>
       </div>
+      <Savings history={data.history} month={month.month} />
       <Chart data={data.history}>
         <Bar stackId="a" dataKey="vorsorge" name="Vorsorge" fill="#2563eb" />
         <Bar stackId="a" dataKey="frei" name="Freies Vermögen" fill="#dc2626" />

@@ -38,6 +38,7 @@ flowchart LR
 
 ## 5. Berechnungen
 - **Reinvermögen** = freies Vermögen + Vorsorge − Verbindlichkeiten.
+- **Veränderung, Sparrate:** letzter Monat, Year to date, 12 Monate. Veränderung = Reinvermögen ohne Pensionskasse gegenüber Periodenbeginn; Sparrate = Veränderung − Anlagerendite in CHF.
 - **Allocation:** liquide Mittel zusammengefasst, Pensionskasse ausgeschlossen.
 - **Rendite:** (Wert − Einzahlungen) / Einzahlungen, nur für Anlagen mit erfassten Einzahlungen.
 - **Annualisiert:** XIRR, ab 180 Tagen Historie.
@@ -48,6 +49,7 @@ flowchart LR
 - Marktwerte und Fondsdaten werden manuell gepflegt.
 - Historie vor dem ersten Import gilt als im ersten Monat eingezahlt, was die annualisierte Rendite verzerrt.
 - Verkäufe müssen als negative Einzahlung erfasst werden, sonst ist die Rendite falsch.
+- Die Sparrate enthält Zinsen ohne erfasste Einzahlungen.
 - Ein unvollständig erfasster Monat verfälscht die Kurven.
 - Fondsgewichte sind der aktuelle Stand, ETF-Werte teils Indexgewichte.
 

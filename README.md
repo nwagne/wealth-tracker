@@ -4,10 +4,10 @@ Selbstgehostete Webapplikation zum Tracking des persönlichen Vermögens. Einmal
 
 ## Funktionen
 
-- **Vermögen:** Vermögensbilanz und Vermögensentwicklung (Vorsorge, freies Vermögen, Reinvermögen)
+- **Vermögen:** Vermögensbilanz und Vermögensentwicklung (Vorsorge, freies Vermögen, Reinvermögen), Veränderung, Anlagerendite und Sparrate (ohne Pensionskasse)
 - **Asset Allocation:** Aufteilung (ohne Pensionskasse), Anlagevermögen vs. Einzahlungen, Renditeverlauf
 - **Investment Breakdown:** Rendite je Anlage, Regionen, Länder, Firmen, Sektoren
-- **Eingabe:** erfassen, bearbeiten, löschen, Monat kopieren
+- **Eingabe:** erfassen, bearbeiten, löschen, einzelne Einträge oder ganze Monate kopieren
 
 ## Technologien
 

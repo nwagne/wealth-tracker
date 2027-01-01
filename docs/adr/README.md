@@ -10,3 +10,4 @@ Nachträglich dokumentiert am 01.01.2027.
 - [ADR 0006: Annualisierte Rendite mit XIRR](0006-renditeberechnung-xirr.md)
 - [ADR 0007: Fondsdaten als CSV](0007-fondsdaten-als-csv.md)
 - [ADR 0008: dbt vorerst nicht einsetzen](0008-dbt-zurueckgestellt.md)
+- [ADR 0009: Sparrate ohne Pensionskasse](0009-sparrate-ohne-pensionskasse.md)
