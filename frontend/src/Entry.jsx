@@ -35,8 +35,18 @@ export default function Entry() {
     }
   }
 
+  // Vorlage ohne id: wird beim Speichern als neuer Eintrag angelegt
+  const duplicate = (e) => {
+    const now = new Date()
+    const end = new Date(now.getFullYear(), now.getMonth(), 0)
+    const lastEnd = `${end.getFullYear()}-${String(end.getMonth() + 1).padStart(2, '0')}-${end.getDate()}`
+    const newest = months[0] > lastEnd ? months[0] : lastEnd
+    setEditing({ ...e, id: undefined, copyOf: e.id, month_end: newest, deposit_chf: 0 })
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
   const save = (data) => run(async () => {
-    await api(editing ? `/entries/${editing.id}` : '/entries', editing ? 'PUT' : 'POST', data)
+    await api(editing?.id ? `/entries/${editing.id}` : '/entries', editing?.id ? 'PUT' : 'POST', data)
     setEditing(null)
   })
 
@@ -76,7 +86,7 @@ export default function Entry() {
       </div>
 
       {options && (
-        <EntryForm key={editing?.id ?? 'new'} options={options} entry={editing}
+        <EntryForm key={editing?.id ?? `new-${editing?.copyOf ?? ''}`} options={options} entry={editing}
           onSave={save} onCancel={() => setEditing(null)} />
       )}
 
@@ -103,7 +113,8 @@ export default function Entry() {
                 <td>{e.month_end}</td><td>{subName(e.subcategory_id)}</td>
                 <td>{e.institution}</td><td>{e.instrument}</td><td>{chf(e.market_value_chf)}</td>
                 <td className="space-x-3">
-                  <button onClick={() => setEditing(e)}>Bearbeiten</button>
+                  <button onClick={() => { setEditing(e); window.scrollTo({ top: 0, behavior: 'smooth' }) }}>Bearbeiten</button>
+                  <button onClick={() => duplicate(e)}>Kopieren</button>
                   <button onClick={() => window.confirm('Eintrag löschen?') && run(() => api(`/entries/${e.id}`, 'DELETE'))}>Löschen</button>
                 </td>
               </tr>

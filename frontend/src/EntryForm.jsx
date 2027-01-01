@@ -76,7 +76,7 @@ export default function EntryForm({ options, entry, onSave, onCancel }) {
       </label>
       <div className="flex gap-2">
         <button className="rounded bg-slate-900 px-4 py-2 text-white">
-          {entry ? 'Änderung speichern' : 'Eintrag speichern'}
+          {entry?.id ? 'Änderung speichern' : 'Eintrag speichern'}
         </button>
         {entry && <button type="button" onClick={onCancel}>Abbrechen</button>}
       </div>
