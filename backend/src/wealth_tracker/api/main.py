@@ -109,3 +109,8 @@ def net_worth(session: Session = Depends(get_session)) -> list[dict]:
         {"month_end": m, **r, "total": r["frei"] + r["vorsorge"] - r["verbindlichkeiten"]}
         for m, r in months.items()
     ]
+
+
+from wealth_tracker.api.analytics import router  # noqa: E402
+
+app.include_router(router)

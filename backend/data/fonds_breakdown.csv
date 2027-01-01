@@ -1,0 +1,83 @@
+﻿instrument,dimension,name,weight_pct,as_of,source
+125615212,country,United States,62.7,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,country,Japan,5.93,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,country,Taiwan,3.31,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,country,United Kingdom,3.18,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,country,Canada,3.07,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,country,China,2.53,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,country,South Korea,2.25,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,country,Switzerland,2.08,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,country,France,1.9,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,country,Germany,1.83,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,country,Other,11.22,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,sector,Information Technology,33.43,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,sector,Financials,15.1,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,sector,Industrials,12.23,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,sector,Consumer Discretionary,10.92,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,sector,Health Care,8.8,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,sector,Energy,4.62,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,sector,Consumer Staples,4.17,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,sector,Communication Services,3.18,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,sector,Materials,3.15,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,sector,Utilities,2.68,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,sector,Real Estate,1.72,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,company,Apple,4.79,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,company,NVIDIA,4.59,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,company,Microsoft,3.73,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,company,Amazon,2.24,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,company,TSMC,1.7,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,company,Alphabet,2.84,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,company,Broadcom,1.46,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,company,Meta Platforms,1.3,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,company,Tesla,1.12,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,company,Other,76.23,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,market,Developed,90.41,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+125615212,market,Emerging,9.59,2026-10-30,FTSE All-World Index (via myfinancialfreedomtracker.com)
+24209517,country,Taiwan,26.73,2026-11-30,MSCI EM IMI Index factsheet
+24209517,country,China,18.91,2026-11-30,MSCI EM IMI Index factsheet
+24209517,country,South Korea,17.73,2026-11-30,MSCI EM IMI Index factsheet
+24209517,country,India,15.14,2026-11-30,MSCI EM IMI Index factsheet
+24209517,country,Brazil,4.04,2026-11-30,MSCI EM IMI Index factsheet
+24209517,country,Other,17.46,2026-11-30,MSCI EM IMI Index factsheet
+24209517,sector,Information Technology,36.98,2026-11-30,MSCI EM IMI Index factsheet
+24209517,sector,Financials,20.47,2026-11-30,MSCI EM IMI Index factsheet
+24209517,sector,Consumer Discretionary,8.43,2026-11-30,MSCI EM IMI Index factsheet
+24209517,sector,Industrials,7.55,2026-11-30,MSCI EM IMI Index factsheet
+24209517,sector,Materials,6.2,2026-11-30,MSCI EM IMI Index factsheet
+24209517,sector,Communication Services,5.78,2026-11-30,MSCI EM IMI Index factsheet
+24209517,sector,Health Care,3.83,2026-11-30,MSCI EM IMI Index factsheet
+24209517,sector,Energy,3.5,2026-11-30,MSCI EM IMI Index factsheet
+24209517,sector,Consumer Staples,3.37,2026-11-30,MSCI EM IMI Index factsheet
+24209517,sector,Utilities,2.18,2026-11-30,MSCI EM IMI Index factsheet
+24209517,sector,Real Estate,1.7,2026-11-30,MSCI EM IMI Index factsheet
+24209517,company,TSMC,13.67,2026-11-30,MSCI EM IMI Index factsheet
+24209517,company,Samsung Electronics,6.19,2026-11-30,MSCI EM IMI Index factsheet
+24209517,company,SK Hynix,4.14,2026-11-30,MSCI EM IMI Index factsheet
+24209517,company,Tencent,2.26,2026-11-30,MSCI EM IMI Index factsheet
+24209517,company,Alibaba,1.53,2026-11-30,MSCI EM IMI Index factsheet
+24209517,company,MediaTek,1.4,2026-11-30,MSCI EM IMI Index factsheet
+24209517,company,China Construction Bank,0.88,2026-11-30,MSCI EM IMI Index factsheet
+24209517,company,HDFC Bank,0.87,2026-11-30,MSCI EM IMI Index factsheet
+24209517,company,ICICI Bank,0.78,2026-11-30,MSCI EM IMI Index factsheet
+24209517,company,Other,68.28,2026-11-30,MSCI EM IMI Index factsheet
+24209517,market,Emerging,100,2026-11-30,MSCI EM IMI Index factsheet
+58848705,company,NVIDIA,3.64,2026-09-30,"Swisscanto Factsheet Responsible 95 (DT-Klasse, gleiche Anlagegruppe)"
+58848705,company,Apple,3.2,2026-09-30,"Swisscanto Factsheet Responsible 95 (DT-Klasse, gleiche Anlagegruppe)"
+58848705,company,Roche,2.65,2026-09-30,"Swisscanto Factsheet Responsible 95 (DT-Klasse, gleiche Anlagegruppe)"
+58848705,company,Alphabet,2.5,2026-09-30,"Swisscanto Factsheet Responsible 95 (DT-Klasse, gleiche Anlagegruppe)"
+58848705,company,Microsoft,2.41,2026-09-30,"Swisscanto Factsheet Responsible 95 (DT-Klasse, gleiche Anlagegruppe)"
+58848705,company,Novartis,2.27,2026-09-30,"Swisscanto Factsheet Responsible 95 (DT-Klasse, gleiche Anlagegruppe)"
+58848705,company,Nestlé,1.98,2026-09-30,"Swisscanto Factsheet Responsible 95 (DT-Klasse, gleiche Anlagegruppe)"
+58848705,company,TSMC,1.63,2026-09-30,"Swisscanto Factsheet Responsible 95 (DT-Klasse, gleiche Anlagegruppe)"
+58848705,company,Amazon,1.49,2026-09-30,"Swisscanto Factsheet Responsible 95 (DT-Klasse, gleiche Anlagegruppe)"
+58848705,company,ABB,1.47,2026-09-30,"Swisscanto Factsheet Responsible 95 (DT-Klasse, gleiche Anlagegruppe)"
+58848705,company,Other,76.76,2026-09-30,"Swisscanto Factsheet Responsible 95 (DT-Klasse, gleiche Anlagegruppe)"
+58848705,asset_class,Aktien Schweiz,20.73,2026-09-30,"Swisscanto Factsheet Responsible 95 (DT-Klasse, gleiche Anlagegruppe)"
+58848705,asset_class,Aktien Ausland,75.38,2026-09-30,"Swisscanto Factsheet Responsible 95 (DT-Klasse, gleiche Anlagegruppe)"
+58848705,asset_class,Obligationen CHF,0.1,2026-09-30,"Swisscanto Factsheet Responsible 95 (DT-Klasse, gleiche Anlagegruppe)"
+58848705,asset_class,Obligationen Fremdwährung,2.39,2026-09-30,"Swisscanto Factsheet Responsible 95 (DT-Klasse, gleiche Anlagegruppe)"
+58848705,asset_class,Geldmarkt,1.32,2026-09-30,"Swisscanto Factsheet Responsible 95 (DT-Klasse, gleiche Anlagegruppe)"
+58848705,asset_class,Übrige,0.08,2026-09-30,"Swisscanto Factsheet Responsible 95 (DT-Klasse, gleiche Anlagegruppe)"
+BTC,sector,Crypto,100,2026-12-31,manuell
+BTC,company,Bitcoin,100,2026-12-31,manuell
+BTC,country,Crypto,100,2026-12-31,manuell
